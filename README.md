@@ -1,1 +1,1 @@
-# stock-analysis-agent-project
+# sales-agent-project
